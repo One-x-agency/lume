@@ -46,3 +46,7 @@ desktop.ini
 .vscode/
 *.suo
 *.user
+
+# User uploads
+uploads/
+bakend/uploads/
